@@ -1,0 +1,32 @@
+Kesavan - AI / ML Engineer & Web Application Developer
+
+Profile Summary:
+I am a passionate AI/ML Engineer with a strong background in web application development. I specialize in bridging the gap between cutting-edge Machine Learning models and practical, user-friendly web interfaces. My focus is on Retrieval-Augmented Generation (RAG) and building robust intelligent systems that solve real-world problems. I have experience in Python, Deep Learning, and Full Stack Web Development.
+
+Skills:
+- Artificial Intelligence & Machine Learning: Python, TensorFlow, PyTorch, Scikit-learn, NLP (Natural Language Processing), Deep Learning, ANN (Artificial Neural Networks).
+- Large Language Models (LLM) & RAG: Prompt Engineering, LangChain, Vector Databases (ChromaDB, Pinecone), Retrieval-Augmented Generation, Chatbots.
+- Web Development: HTML5, CSS3, JavaScript (ES6+), React.js, FastAPI, Node.js, REST APIs.
+- Tools & Platforms: Git, GitHub, Docker, AWS, Replit.
+
+Projects:
+
+1. Smart Feedback System (RAG based)
+Description: An intelligent feedback analysis tool designed to process large volumes of user feedback. It uses RAG to categorize comments, identify sentiment, and summarize key issues automatically.
+Tech Stack: Python, FastAPI, LangChain, OpenAI API, ChromaDB.
+Key Features: Real-time analysis, semantic search over feedback, actionable insight generation.
+
+2. Coding Error Explainer
+Description: A developer productivity tool that helps debug code. Users paste error logs, and the system uses an LLM to explain the root cause in simple terms and suggests potential fixes.
+Tech Stack: React, Node.js, OpenAI GPT-4 API.
+Key Features: Syntax highlighting, step-by-step debugging guide, multi-language support.
+
+3. AI Web Portfolio
+Description: A modern personal website featuring a custom-trained AI chatbot. The chatbot can answer questions about my background and projects by retrieving information from my portfolio data.
+Tech Stack: HTML, CSS, JavaScript, Python (Backend).
+Key Features: Dark mode, responsive design, context-aware AI chat.
+
+Contact Information:
+Email: kesavan@example.com
+LinkedIn: [Link to LinkedIn Profile]
+GitHub: [Link to GitHub Profile]

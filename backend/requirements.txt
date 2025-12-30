@@ -1,0 +1,7 @@
+fastapi==0.100.0
+uvicorn==0.23.0
+langchain==0.0.235
+chromadb==0.4.5
+openai==0.27.8
+python-dotenv==1.0.0
+tiktoken
